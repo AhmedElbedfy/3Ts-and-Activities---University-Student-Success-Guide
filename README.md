@@ -17,17 +17,18 @@ A responsive, single-page web project for university students. It explains the "
 | Section | What it covers |
 |---|---|
 | **Intro** | Why this matters for every university student |
-| **CV comparison** | A basic CV next to an advanced one, to show the difference |
+| **CV comparison** | A basic CV next to an advanced one, with each new line tagged by the T it came from |
 | **The 3 Ts** | Training (internships), Volunteering, and Self-Learning, each with examples |
 | **Student activities** | Types of activities and the criteria for choosing one |
 | **Action plan** | A 5-step checklist with a progress bar |
-| **Resources** | Curated links to useful platforms |
+| **Resources** | Training, learning, and volunteering platforms |
 
 ## Features
 
 - Arabic RTL layout with the Cairo font
 - Interactive CV comparison (Basic vs Advanced)
-- Action plan checklist with live progress tracking
+- Action plan checklist with a progress bar, saved on your device
+- Quick links from the hero to each of the 3 Ts and activities
 - Smooth-scrolling navigation and hover animations
 - Automatic dark mode (follows the system setting)
 - Mobile responsive design
