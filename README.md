@@ -6,6 +6,8 @@ A modern Arabic (RTL) website that guides university students to build 21st-cent
 
 ### 🔗 Live site: **[ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide](https://ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide/)**
 
+[![3Ts and Activities preview](assets/og-image.png)](https://ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide/)
+
 ---
 
 ## About
@@ -32,7 +34,8 @@ A responsive, single-page web project for university students. It explains the "
 - Smooth-scrolling navigation and hover animations
 - Automatic dark mode (follows the system setting)
 - Mobile responsive design
-- Open Graph and Twitter/X meta tags for link previews
+- Share image and Open Graph / Twitter tags for rich previews on LinkedIn, WhatsApp, and X
+- Custom favicon and app icons (SVG + PNG)
 
 ## Tech
 
