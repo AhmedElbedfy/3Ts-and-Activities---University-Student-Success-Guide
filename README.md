@@ -1,47 +1,75 @@
-# 3Ts and Activities - University Student Success Guide
-A modern Arabic website designed to guide university students on developing essential 21st-century skills through Training, Volunteering, Self-Learning, and Student Activities.
+# 3Ts and Activities – University Student Success Guide
 
-## Description
-This project is a responsive, RTL Arabic single-page web application tailored for university students. It helps students understand and apply the "3 Ts and Activities" framework, which focuses on training (internships), volunteering, self-learning (online courses), and meaningful student activities to build employable skills and prepare for the job market.
+**تلات تاءات وأنشطة – دليلك للنجاح الجامعي**
 
-Using clear examples, interactive sections, and actionable advice, the website motivates students to proactively develop themselves during their academic years.
+A modern Arabic (RTL) website that guides university students to build 21st-century skills through **Training, Volunteering, Self-Learning, and Student Activities**.
+
+### 🔗 Live site: **[ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide](https://ahmedelbedfy.github.io/3Ts-and-Activities---University-Student-Success-Guide/)**
+
+---
+
+## About
+
+A responsive, single-page web project for university students. It explains the "3 Ts and Activities" framework (التدريب، التطوع، التعلم الذاتي، والأنشطة الطلابية) with clear examples and practical advice, so students can start building employable skills and prepare for the job market while they are still studying.
+
+## Page sections
+
+| Section | What it covers |
+|---|---|
+| **Intro** | Why this matters for every university student |
+| **CV comparison** | A basic CV next to an advanced one, to show the difference |
+| **The 3 Ts** | Training (internships), Volunteering, and Self-Learning, each with examples |
+| **Student activities** | Types of activities and the criteria for choosing one |
+| **Action plan** | A 5-step checklist with a progress bar |
+| **Resources** | Curated links to useful platforms |
 
 ## Features
-- Clean modern design with Arabic RTL support
+
+- Arabic RTL layout with the Cairo font
 - Interactive CV comparison (Basic vs Advanced)
-- Detailed explanations for each of the 3 Ts with examples
-- Student activities section with selection criteria
-- Action plan checklist to help students track progress
-- Resources section with curated external links
-- Mobile responsive and accessible design
-- Smooth scrolling navigation and animations
+- Action plan checklist with live progress tracking
+- Smooth-scrolling navigation and hover animations
+- Automatic dark mode (follows the system setting)
+- Mobile responsive design
+- Open Graph and Twitter/X meta tags for link previews
 
-## Installation
-To run the project locally:
+## Tech
 
-## Clone the repository:
-git clone https://github.com/yourusername/3ts-student-guide.git
+- HTML5
+- CSS3 (custom properties / design tokens, media queries)
+- Vanilla JavaScript
+- Hosted on GitHub Pages
 
-Open index.html in your preferred web browser.
+No frameworks, no build tools, no server: it is a single `index.html` file.
 
-(No build tools or server needed; purely static front-end)
+## Run locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/AhmedElbedfy/3Ts-and-Activities---University-Student-Success-Guide.git
+   ```
+
+2. Open `index.html` in your browser.
 
 ## Usage
-Share the website URL as an educational resource for university students.
 
-Customize content as needed (texts, links, examples).
-
-Use it for presentations, workshops, or interactive learning.
+- Share the live site as an educational resource for university students.
+- Use it in presentations, workshops, or student orientation sessions.
+- Customize the texts, links, and examples to fit your university.
 
 ## Contributing
-Contributions are welcome! Feel free to submit pull requests or issues for improvements, bug fixes, or content additions.
 
-Please follow the repository’s code style guidelines and test your changes before submission.
+Contributions are welcome. Feel free to open an issue or a pull request for improvements, fixes, or new content.
 
 ## License
+
 This project is licensed under the MIT License.
 
-Contact
-For questions or support, contact:
-Ahmed Khaled – Ahmed.Khaled.Hussain@gmail.com
-GitHub: AhmedElbedfy
+## Contact
+
+**Ahmed Khaled**
+
+- GitHub: [AhmedElbedfy](https://github.com/AhmedElbedfy)
+- LinkedIn: [ahmedelbedfy](https://www.linkedin.com/in/ahmedelbedfy/)
+- Email: Ahmed.Khaled.Hussain@gmail.com
