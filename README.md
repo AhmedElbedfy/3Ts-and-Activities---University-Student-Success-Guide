@@ -77,3 +77,12 @@ This project is licensed under the MIT License.
 - GitHub: [AhmedElbedfy](https://github.com/AhmedElbedfy)
 - LinkedIn: [ahmedelbedfy](https://www.linkedin.com/in/ahmedelbedfy/)
 - Email: Ahmed.Khaled.Hussain@gmail.com
+
+## Visitor stats
+
+Visits are counted with **GoatCounter**, in the same dashboard as Ahmed's other sites (<https://ahmedelbedfy.goatcounter.com>), under the path `/3Ts-and-Activities---University-Student-Success-Guide/`. One script tag sits at the end of `index.html`.
+
+- **Privacy:** no cookies and no unique IDs are stored in the visitor's browser.
+- **Bots:** GoatCounter ignores bots that say they are bots. A bot disguised as a normal browser can still be counted.
+- **Outbound calls:** `https://gc.zgo.at/count.js` (script) and `https://ahmedelbedfy.goatcounter.com/count` (count). If a Content-Security-Policy is added, allow `script-src https://gc.zgo.at` and `connect-src`/`img-src https://ahmedelbedfy.goatcounter.com`.
+- **Remove:** delete the script tag from `index.html`.
